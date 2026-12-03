@@ -1,0 +1,39 @@
+# Compiled Java & Maven build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven wrapper / logs
+.mvn/timing.properties
+hs_err_pid*
+replay_pid*
+*.log
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & Secrets (never commit!)
+.env
+*.pem
+*.key
+*.jks
+application-local.properties

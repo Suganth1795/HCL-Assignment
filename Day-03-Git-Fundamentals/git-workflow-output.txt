@@ -1,0 +1,76 @@
+﻿=== 1. Initialize Bare Remote & Local Repository ===
+Initialized empty Git repository in C:/Users/sugan/AppData/Local/Temp/day03-git-demo-1073525585/remote-repo.git/
+Initialized empty Git repository in C:/Users/sugan/AppData/Local/Temp/day03-git-demo-1073525585/student-record-app/.git/
+[main (root-commit) 113d934] chore: initial student record app with README and Java/Maven .gitignore
+ 3 files changed, 58 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 src/main/java/com/hcl/training/day03/StudentRecordApp.java
+
+=== 2. Verify .gitignore Excludes target/ and .env ===
+On branch main
+Ignored files:
+  (use "git add -f <file>..." to include in what will be committed)
+	.env
+	target/
+
+nothing to commit, working tree clean
+
+=== 3. Feature Branch & Merge ===
+[feature/student-count ac04e05] feat: document student count feature in README
+ 1 file changed, 3 insertions(+)
+Merge made by the 'ort' strategy.
+ README.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+=== 4. Deliberate Merge Conflict & Resolution ===
+[branch-a 12449a6] feat(branch-a): update banner to v1.1 - Branch A
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[branch-b 8c79c4a] feat(branch-b): update banner to v1.1 - Branch B
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Updating dca60be..12449a6
+Fast-forward (no commit created; -m option ignored)
+ src/main/java/com/hcl/training/day03/StudentRecordApp.java | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+--- Attempting merge of branch-b (expecting conflict) ---
+Auto-merging src/main/java/com/hcl/training/day03/StudentRecordApp.java
+CONFLICT (content): Merge conflict in src/main/java/com/hcl/training/day03/StudentRecordApp.java
+Automatic merge failed; fix conflicts and then commit the result.
+--- Conflict markers detected in StudentRecordApp.java ---
+package com.hcl.training.day03;
+
+import java.util.List;
+
+public class StudentRecordApp {
+    public record Student(int id, String name, double marks) {}
+
+    public static void main(String[] args) {
+        List<Student> students = List.of(
+                new Student(101, "Aarav Sharma", 88.5),
+                new Student(102, "Priya Nair", 92.0)
+        );
+<<<<<<< HEAD
+        System.out.println("=== Student Record System (v1.1 - Branch A) ===");
+=======
+        System.out.println("=== Student Record System (v1.1 - Branch B) ===");
+>>>>>>> branch-b
+        students.forEach(s -> System.out.println(s.id() + " - " + s.name()));
+    }
+}
+--- Resolving conflict manually ---
+[main 7018beb] fix(merge): resolve banner conflict between branch-a and branch-b
+
+=== 5. Connect Remote, Push, and Pull ===
+branch 'main' set up to track 'origin/main'.
+
+=== 6. Commit Graph ===
+*   7018beb (HEAD -> main, origin/main) fix(merge): resolve banner conflict between branch-a and branch-b
+|\  
+| * 8c79c4a (branch-b) feat(branch-b): update banner to v1.1 - Branch B
+* | 12449a6 (branch-a) feat(branch-a): update banner to v1.1 - Branch A
+|/  
+*   dca60be merge: integrate feature/student-count into main
+|\  
+| * ac04e05 (feature/student-count) feat: document student count feature in README
+|/  
+* 113d934 chore: initial student record app with README and Java/Maven .gitignore

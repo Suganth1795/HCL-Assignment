@@ -11,7 +11,7 @@ This repository contains genuine, tested, and documented implementations for all
 |---|---|---|---|
 | Day 01 | `Day-01-Java-Functional-Interfaces/` | Assignment 1 — Student Collection & Functional Interfaces (`Predicate`, `Function`, `Consumer`) | Completed |
 | Day 02 | `Day-02-Modern-Java/` | Assignment 2 — Modern Java (8–21): Streams, `Optional`, Text Blocks, `switch` Expressions | Completed |
-| Day 03 | `Day-03-Git-Fundamentals/` | Assignment 3 — Git Fundamentals and Collaboration | Pending |
+| Day 03 | `Day-03-Git-Fundamentals/` | Assignment 3 — Git Fundamentals and Collaboration | Completed |
 | Day 04 | `Day-04-Maven-Debugging/` | Assignment 4 — Maven, IDE, and Debugging | Pending |
 | Day 05 | `Day-05-SQL-Database/` | Assignment 5 — SQL and Database | Pending |
 | Day 06 | `Day-06-Spring-Boot-REST/` | Assignment 6 — Spring Core, Spring Boot, and REST | Pending |
