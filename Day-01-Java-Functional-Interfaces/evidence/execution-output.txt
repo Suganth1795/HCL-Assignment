@@ -1,0 +1,54 @@
+=== Main Execution Output ===
+==================================================================
+               ALL REGISTERED STUDENTS (Total: 12)               
+==================================================================
+ID: 101 | Name: Aarav Sharma     | Marks:  88.50 | Result: PASS
+ID: 102 | Name: Priya Nair       | Marks:  92.00 | Result: PASS
+ID: 103 | Name: Rohan Verma      | Marks:  49.00 | Result: FAIL
+ID: 104 | Name: Sneha Iyer       | Marks:  50.00 | Result: PASS
+ID: 105 | Name: Vikram Rao       | Marks:  34.50 | Result: FAIL
+ID: 106 | Name: Ananya Das       | Marks:  76.00 | Result: PASS
+ID: 107 | Name: Karthik Menon    | Marks: 100.00 | Result: PASS
+ID: 108 | Name: Meera Krishnan   | Marks:  61.50 | Result: PASS
+ID: 109 | Name: Siddharth Joshi  | Marks:   0.00 | Result: FAIL
+ID: 110 | Name: Divya Patel      | Marks:  54.00 | Result: PASS
+ID: 111 | Name: Arjun Reddy      | Marks:  45.50 | Result: FAIL
+ID: 112 | Name: Neha Kulkarni    | Marks:  81.00 | Result: PASS
+
+==================================================================
+         STUDENTS WHO SCORED 50 OR ABOVE (Predicate >= 50)        
+==================================================================
+ID: 101 | Name: Aarav Sharma     | Marks:  88.50 | Result: PASS
+ID: 102 | Name: Priya Nair       | Marks:  92.00 | Result: PASS
+ID: 104 | Name: Sneha Iyer       | Marks:  50.00 | Result: PASS
+ID: 106 | Name: Ananya Das       | Marks:  76.00 | Result: PASS
+ID: 107 | Name: Karthik Menon    | Marks: 100.00 | Result: PASS
+ID: 108 | Name: Meera Krishnan   | Marks:  61.50 | Result: PASS
+ID: 110 | Name: Divya Patel      | Marks:  54.00 | Result: PASS
+ID: 112 | Name: Neha Kulkarni    | Marks:  81.00 | Result: PASS
+------------------------------------------------------------------
+Total Passed Students: 8 / 12
+
+=== Test Suite Output ===
+Running Day 01 Test Suite...
+====================================================
+[PASS] Normal case: expected 2 passing students
+[PASS] Normal case: formatted output should match Alice and Charlie
+[PASS] Boundary case: 50.0 and 100.0 should pass, 0.0 and 49.99 should not
+[PASS] Boundary case: 50.0 must be included
+[PASS] Boundary case: 100.0 must be included
+[PASS] Empty list case: expected 0 processed students
+[PASS] Empty list case: consumer should not receive items
+[PASS] Invalid ID (0) should throw IllegalArgumentException
+[PASS] Negative ID should throw IllegalArgumentException
+[PASS] Null name should throw IllegalArgumentException
+[PASS] Blank name should throw IllegalArgumentException
+[PASS] Marks < 0 should throw IllegalArgumentException
+[PASS] Marks > 100 should throw IllegalArgumentException
+[PASS] NaN marks should throw IllegalArgumentException
+[PASS] Null student list should throw NullPointerException
+[PASS] Null predicate should throw NullPointerException
+[PASS] Null formatter should throw NullPointerException
+[PASS] Null consumer should throw NullPointerException
+====================================================
+Test Summary: 18 passed, 0 failed
