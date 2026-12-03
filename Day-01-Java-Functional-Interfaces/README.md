@@ -26,7 +26,7 @@ Create an immutable `Student` model, store at least ten student records in a col
 Day-01-Java-Functional-Interfaces/
 ├── README.md
 ├── evidence/
-│   └── execution-output.txt
+│   └── output.png
 ├── src/
 │   └── com/hcl/training/day01/
 │       ├── Main.java
@@ -67,7 +67,9 @@ java -cp out com.hcl.training.day01.StudentProcessorTest
 The program initializes 12 student records (IDs `101`–`112`) with marks ranging from `0.00` to `100.00`.
 When filtered with `marks >= 50.0`, **8 of 12** students pass (IDs `101, 102, 104, 106, 107, 108, 110, 112`).
 
-See full captured output in [`evidence/execution-output.txt`](evidence/execution-output.txt).
+See captured execution output screenshot:
+
+![Execution Output](evidence/output.png)
 
 ## 10. Testing Details
 [`StudentProcessorTest.java`](test/com/hcl/training/day01/StudentProcessorTest.java) runs **18 automated assertions** covering:
