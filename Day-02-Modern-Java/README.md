@@ -29,7 +29,7 @@ Build a modern Java 21 analytics service that computes student performance metri
 Day-02-Modern-Java/
 ├── README.md
 ├── functional-and-streams-explanation.md
-├── output.txt
+├── output.png
 ├── src/
 │   └── com/hcl/training/day02/
 │       ├── Main.java
@@ -72,7 +72,9 @@ java -cp out com.hcl.training.day02.StudentAnalyticsServiceTest
 - **Highest Mark:** `100.00`
 - **Average Mark:** `61.00`
 
-Full captured output is saved in [`output.txt`](output.txt), and the one-page explanation is in [`functional-and-streams-explanation.md`](functional-and-streams-explanation.md).
+The one-page explanation is in [`functional-and-streams-explanation.md`](functional-and-streams-explanation.md).
+
+![Execution Output](output.png)
 
 ## 10. Testing Details
 [`StudentAnalyticsServiceTest.java`](test/com/hcl/training/day02/StudentAnalyticsServiceTest.java) runs **33 assertions** covering:
