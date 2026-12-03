@@ -25,8 +25,7 @@ Create an immutable `Student` model, store at least ten student records in a col
 ```text
 Day-01-Java-Functional-Interfaces/
 ├── README.md
-├── evidence/
-│   └── output.png
+├── output.png
 ├── src/
 │   └── com/hcl/training/day01/
 │       ├── Main.java
@@ -69,7 +68,7 @@ When filtered with `marks >= 50.0`, **8 of 12** students pass (IDs `101, 102, 10
 
 See captured execution output screenshot:
 
-![Execution Output](evidence/output.png)
+![Execution Output](output.png)
 
 ## 10. Testing Details
 [`StudentProcessorTest.java`](test/com/hcl/training/day01/StudentProcessorTest.java) runs **18 automated assertions** covering:
