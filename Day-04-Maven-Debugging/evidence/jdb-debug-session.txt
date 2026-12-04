@@ -1,0 +1,40 @@
+﻿Initializing jdb ...
+> Deferring breakpoint com.hcl.training.day04.BuggyGradeAnalyzer:13.
+It will be set after the class is loaded.
+> Deferring breakpoint com.hcl.training.day04.BuggyGradeAnalyzer:15.
+It will be set after the class is loaded.
+> run com.hcl.training.day04.BuggyGradeAnalyzer
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+> 
+VM Started: Set deferred breakpoint com.hcl.training.day04.BuggyGradeAnalyzer:15
+Set deferred breakpoint com.hcl.training.day04.BuggyGradeAnalyzer:13
+
+Breakpoint hit: "thread=main", com.hcl.training.day04.BuggyGradeAnalyzer.calculateAverageBuggy(), line=13 bci=12
+
+main[1] Method arguments:
+marks = instance of double[3] (id=527)
+Local variables:
+sum = 0.0
+i = 0
+main[1] > 
+Breakpoint hit: "thread=main", com.hcl.training.day04.BuggyGradeAnalyzer.calculateAverageBuggy(), line=13 bci=12
+
+main[1] Method arguments:
+marks = instance of double[3] (id=527)
+Local variables:
+sum = 80.0
+i = 1
+main[1] > 
+Breakpoint hit: "thread=main", com.hcl.training.day04.BuggyGradeAnalyzer.calculateAverageBuggy(), line=15 bci=24
+
+main[1] Method arguments:
+marks = instance of double[3] (id=527)
+Local variables:
+sum = 170.0
+main[1]  sum = 170.0
+main[1]  marks.length = 3
+main[1] > Expected Average: 90.00
+Actual Buggy Average: 56.67
+Input stream closed.
+

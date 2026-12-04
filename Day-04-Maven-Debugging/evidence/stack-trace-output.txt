@@ -1,0 +1,13 @@
+﻿java : Exception in thread "main" java.lang.NumberFormatException: For input string: "not_a_number"
+At line:1 char:122
++ ... } catch {}; java -cp C:\PROJECTS\HCL-Assignment\Day-04-Maven-Debuggin ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Exception in th... "not_a_number":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054)
+	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+	at java.base/java.lang.Double.parseDouble(Double.java:792)
+	at com.hcl.training.day04.StackTraceDemo.parseStudentCsv(StackTraceDemo.java:13)
+	at com.hcl.training.day04.StackTraceDemo.processRecord(StackTraceDemo.java:18)
+	at com.hcl.training.day04.StackTraceDemo.main(StackTraceDemo.java:24)

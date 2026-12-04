@@ -1,0 +1,19 @@
+﻿Average Marks: 85.67
+Students JSON (via Gson):
+[
+  {
+    "id": 101,
+    "name": "Aarav Sharma",
+    "marks": 88.5
+  },
+  {
+    "id": 102,
+    "name": "Priya Nair",
+    "marks": 92.0
+  },
+  {
+    "id": 103,
+    "name": "Sneha Iyer",
+    "marks": 76.5
+  }
+]
