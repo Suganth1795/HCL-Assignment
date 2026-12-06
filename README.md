@@ -13,7 +13,7 @@ This repository contains genuine, tested, and documented implementations for all
 | Day 02 | `Day-02-Modern-Java/` | Assignment 2 — Modern Java (8–21): Streams, `Optional`, Text Blocks, `switch` Expressions | Completed |
 | Day 03 | `Day-03-Git-Fundamentals/` | Assignment 3 — Git Fundamentals and Collaboration | Completed |
 | Day 04 | `Day-04-Maven-Debugging/` | Assignment 4 — Maven, IDE, and Debugging | Completed |
-| Day 05 | `Day-05-SQL-Database/` | Assignment 5 — SQL and Database | Pending |
+| Day 05 | `Day-05-SQL-Database/` | Assignment 5 — SQL and Database | Completed |
 | Day 06 | `Day-06-Spring-Boot-REST/` | Assignment 6 — Spring Core, Spring Boot, and REST | Pending |
 | Day 07 | `Day-07-Spring-Security-JWT/` | Assignment 7 — Spring Security and JWT | Pending |
 | Day 08 | `Day-08-Backend-Testing/` | Assignment 8 — Backend Testing and Code Quality | Pending |

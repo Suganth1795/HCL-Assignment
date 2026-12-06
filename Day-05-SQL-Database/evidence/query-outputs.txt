@@ -1,0 +1,90 @@
+=== Query 3: SELECT with WHERE, IN, BETWEEN, and LIKE (6 row(s)) ===
++------------+---------------+------------------+------+
+| student_id | full_name     | department       | cgpa |
++------------+---------------+------------------+------+
+| 102        | Priya Nair    | Computer Science | 9.2  |
+| 101        | Aarav Sharma  | Computer Science | 8.85 |
+| 112        | Neha Kulkarni | Computer Science | 8.4  |
+| 106        | Ananya Das    | Computer Science | 8.1  |
+| 104        | Sneha Iyer    | Information Tech | 7.9  |
+| 110        | Divya Patel   | Information Tech | 7.5  |
++------------+---------------+------------------+------+
+
+=== Query 4a: INNER JOIN (Enrolled Students & Courses) (18 row(s)) ===
++------------+-----------------+-------------+-----------------------------+-------+
+| student_id | full_name       | course_code | course_name                 | marks |
++------------+-----------------+-------------+-----------------------------+-------+
+| 101        | Aarav Sharma    | CS101       | Modern Java Programming     | 88.5  |
+| 101        | Aarav Sharma    | CS102       | Database Management Systems | 84    |
+| 102        | Priya Nair      | CS101       | Modern Java Programming     | 95    |
+| 102        | Priya Nair      | CS103       | Spring Boot Microservices   | 91    |
+| 103        | Rohan Verma     | EC101       | Embedded Systems Basics     | 58    |
+| 104        | Sneha Iyer      | CS102       | Database Management Systems | 79    |
+| 104        | Sneha Iyer      | IT201       | Web Engineering & React     | 82    |
+| 105        | Vikram Rao      | EC101       | Embedded Systems Basics     | 45    |
+| 106        | Ananya Das      | CS101       | Modern Java Programming     | 76    |
+| 106        | Ananya Das      | IT201       | Web Engineering & React     | 80.5  |
+| 107        | Karthik Menon   | CS101       | Modern Java Programming     | 98    |
+| 107        | Karthik Menon   | CS102       | Database Management Systems | 94    |
+| 107        | Karthik Menon   | CS103       | Spring Boot Microservices   | 92.5  |
+| 108        | Meera Krishnan  | EC101       | Embedded Systems Basics     | 67    |
+| 109        | Siddharth Joshi | EC101       | Embedded Systems Basics     | 41    |
+| 110        | Divya Patel     | IT201       | Web Engineering & React     | 74    |
+| 112        | Neha Kulkarni   | CS102       | Database Management Systems | 86    |
+| 112        | Neha Kulkarni   | CS103       | Spring Boot Microservices   | 83    |
++------------+-----------------+-------------+-----------------------------+-------+
+
+=== Query 4b: LEFT JOIN (All Students Including Unenrolled Student 111) (19 row(s)) ===
++------------+-----------------+-------------+-------+
+| student_id | full_name       | course_code | marks |
++------------+-----------------+-------------+-------+
+| 101        | Aarav Sharma    | CS101       | 88.5  |
+| 101        | Aarav Sharma    | CS102       | 84    |
+| 102        | Priya Nair      | CS101       | 95    |
+| 102        | Priya Nair      | CS103       | 91    |
+| 103        | Rohan Verma     | EC101       | 58    |
+| 104        | Sneha Iyer      | CS102       | 79    |
+| 104        | Sneha Iyer      | IT201       | 82    |
+| 105        | Vikram Rao      | EC101       | 45    |
+| 106        | Ananya Das      | CS101       | 76    |
+| 106        | Ananya Das      | IT201       | 80.5  |
+| 107        | Karthik Menon   | CS101       | 98    |
+| 107        | Karthik Menon   | CS102       | 94    |
+| 107        | Karthik Menon   | CS103       | 92.5  |
+| 108        | Meera Krishnan  | EC101       | 67    |
+| 109        | Siddharth Joshi | EC101       | 41    |
+| 110        | Divya Patel     | IT201       | 74    |
+| 111        | Arjun Reddy     | NULL        | NULL  |
+| 112        | Neha Kulkarni   | CS102       | 86    |
+| 112        | Neha Kulkarni   | CS103       | 83    |
++------------+-----------------+-------------+-------+
+
+=== Query 5: Course-wise Report (GROUP BY, HAVING, COUNT, AVG) (5 row(s)) ===
++-------------+-----------------------------+-------------------+---------------+
+| course_code | course_name                 | enrolled_students | average_marks |
++-------------+-----------------------------+-------------------+---------------+
+| CS101       | Modern Java Programming     | 4                 | 89.38         |
+| CS103       | Spring Boot Microservices   | 3                 | 88.83         |
+| CS102       | Database Management Systems | 4                 | 85.75         |
+| IT201       | Web Engineering & React     | 3                 | 78.83         |
+| EC101       | Embedded Systems Basics     | 4                 | 52.75         |
++-------------+-----------------------------+-------------------+---------------+
+
+=== Query 6a: Verify Transaction COMMIT (Enrollment 19 persisted) (1 row(s)) ===
++---------------+------------+-----------+-------+
+| enrollment_id | student_id | course_id | marks |
++---------------+------------+-----------+-------+
+| 19            | 111        | 206       | 78    |
++---------------+------------+-----------+-------+
+
+=== Query 6b: Verify Transaction ROLLBACK (Student 101 CGPA unchanged at 8.85) (1 row(s)) ===
++------------+--------------+------+
+| student_id | full_name    | cgpa |
++------------+--------------+------+
+| 101        | Aarav Sharma | 8.85 |
++------------+--------------+------+
+
+=== Constraint & Negative Tests ===
+[PASS] Foreign key rejected invalid student_id=999 (FOREIGN KEY constraint failed)
+[PASS] CHECK constraint rejected cgpa=12.5 (CHECK constraint failed: cgpa >= 0.0 AND cgpa <= 10.0)
+[PASS] UNIQUE constraint rejected duplicate enrollment (UNIQUE constraint failed: Enrollment.student_id, Enrollment.course_id)
