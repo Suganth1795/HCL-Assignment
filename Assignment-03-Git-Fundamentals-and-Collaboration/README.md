@@ -51,7 +51,7 @@ Day-03-Git-Fundamentals/
 Run the reproducible Git workflow demo from PowerShell:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File Day-03-Git-Fundamentals\demo-git-workflow.ps1
+powershell -ExecutionPolicy Bypass -File Assignment-03-Git-Fundamentals-and-Collaboration\demo-git-workflow.ps1
 ```
 
 ## 9. Sample Input and Output

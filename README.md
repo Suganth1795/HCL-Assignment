@@ -7,28 +7,28 @@ This repository contains genuine, tested, and documented implementations for all
 
 ## Repository Structure (Aligned to Official Question Bank)
 
-| Day | Folder | Official Assignment | Status |
+| Assignment | Folder | Official Assignment | Status |
 |---|---|---|---|
-| Day 01 | `Day-01-Java-Functional-Interfaces/` | Assignment 1 — Student Collection & Functional Interfaces (`Predicate`, `Function`, `Consumer`) | Completed |
-| Day 02 | `Day-02-Modern-Java/` | Assignment 2 — Modern Java (8–21): Streams, `Optional`, Text Blocks, `switch` Expressions | Completed |
-| Day 03 | `Day-03-Git-Fundamentals/` | Assignment 3 — Git Fundamentals and Collaboration | Completed |
-| Day 04 | `Day-04-Maven-Debugging/` | Assignment 4 — Maven, IDE, and Debugging | Completed |
-| Day 05 | `Day-05-SQL-Database/` | Assignment 5 — SQL and Database | Completed |
-| Day 06 | `Day-06-Spring-Boot-REST/` | Assignment 6 — Spring Core, Spring Boot, and REST | Pending |
-| Day 07 | `Day-07-Spring-Security-JWT/` | Assignment 7 — Spring Security and JWT | Pending |
-| Day 08 | `Day-08-Backend-Testing/` | Assignment 8 — Backend Testing and Code Quality | Pending |
-| Day 09 | `Day-09-Logging-Monitoring/` | Assignment 9 — Logging and Monitoring | Pending |
-| Day 10 | `Day-10-SOLID-Design-Patterns/` | Assignment 10 — SOLID and Design Patterns | Pending |
-| Day 11 | `Day-11-HTML-CSS-Bootstrap/` | Assignment 11 — HTML5, CSS3, and Bootstrap 5 | Pending |
-| Day 12 | `Day-12-JavaScript/` | Assignment 12 — JavaScript Fundamentals | Pending |
-| Day 13 | `Day-13-TypeScript/` | Assignment 13 — TypeScript | Pending |
-| Day 14 | `Day-14-React-And-Testing/` | Assignment 14 — React.js, React Testing Library & Playwright | Pending |
-| Day 15 | `Day-15-Full-Stack-Integration/` | Assignment 15 — Full-Stack Integration | Pending |
-| Day 16 | `Day-16-Microservices/` | Assignment 16 — Microservices Concepts | Pending |
-| Day 17 | `Day-17-Docker-CICD/` | Assignment 17 — Docker and CI/CD | Pending |
-| Day 18 | `Day-18-Cloud-Awareness/` | Assignment 18 — Cloud Awareness | Pending |
-| Day 19 | `Day-19-Security-Practices/` | Assignment 19 — Security Practices | Pending |
-| Day 20 | `Day-20-Agile-Project-Readiness/` | Assignment 20 — Agile and Project Readiness | Pending |
+| Assignment 01 | `Assignment-01-Student-Collection-Functional-Interfaces/` | Assignment 1 — Student Collection & Functional Interfaces (`Predicate`, `Function`, `Consumer`) | Completed |
+| Assignment 02 | `Assignment-02-Modern-Java/` | Assignment 2 — Modern Java (8–21): Streams, `Optional`, Text Blocks, `switch` Expressions | Completed |
+| Assignment 03 | `Assignment-03-Git-Fundamentals-and-Collaboration/` | Assignment 3 — Git Fundamentals and Collaboration | Completed |
+| Assignment 04 | `Assignment-04-Maven-IDE-and-Debugging/` | Assignment 4 — Maven, IDE, and Debugging | Completed |
+| Assignment 05 | `Assignment-05-SQL-and-Database/` | Assignment 5 — SQL and Database | Completed |
+| Assignment 06 | `Assignment-06-Spring-Core-Spring-Boot-and-REST/` | Assignment 6 — Spring Core, Spring Boot, and REST | Completed |
+| Assignment 07 | `Assignment-07-Spring-Security-and-JWT/` | Assignment 7 — Spring Security and JWT | Completed |
+| Assignment 08 | `Assignment-08-Backend-Testing-and-Code-Quality/` | Assignment 8 — Backend Testing and Code Quality | Pending |
+| Assignment 09 | `Assignment-09-Logging-and-Monitoring/` | Assignment 9 — Logging and Monitoring | Pending |
+| Assignment 10 | `Assignment-10-SOLID-and-Design-Patterns/` | Assignment 10 — SOLID and Design Patterns | Pending |
+| Assignment 11 | `Assignment-11-HTML5-CSS3-and-Bootstrap-5/` | Assignment 11 — HTML5, CSS3, and Bootstrap 5 | Pending |
+| Assignment 12 | `Assignment-12-JavaScript-Fundamentals/` | Assignment 12 — JavaScript Fundamentals | Pending |
+| Assignment 13 | `Assignment-13-TypeScript/` | Assignment 13 — TypeScript | Pending |
+| Assignment 14 | `Assignment-14-React-js/` | Assignment 14 — React.js, React Testing Library & Playwright | Pending |
+| Assignment 15 | `Assignment-15-Full-Stack-Integration/` | Assignment 15 — Full-Stack Integration | Pending |
+| Assignment 16 | `Assignment-16-Microservices-Concepts/` | Assignment 16 — Microservices Concepts | Pending |
+| Assignment 17 | `Assignment-17-Docker-and-CICD/` | Assignment 17 — Docker and CI/CD | Pending |
+| Assignment 18 | `Assignment-18-Cloud-Awareness/` | Assignment 18 — Cloud Awareness | Pending |
+| Assignment 19 | `Assignment-19-Security-Practices/` | Assignment 19 — Security Practices | Pending |
+| Assignment 20 | `Assignment-20-Agile-and-Project-Readiness/` | Assignment 20 — Agile and Project Readiness | Pending |
 
 ## Standards Followed
 

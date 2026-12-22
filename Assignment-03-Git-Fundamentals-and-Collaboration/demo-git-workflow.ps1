@@ -15,8 +15,8 @@ Set-Location $localDir
 git config user.name "Suganth1795"
 git config user.email "suganthcl7@gmail.com"
 
-Copy-Item "C:\PROJECTS\HCL-Assignment\Day-03-Git-Fundamentals\student-record-app\.gitignore" -Destination $localDir
-Copy-Item "C:\PROJECTS\HCL-Assignment\Day-03-Git-Fundamentals\student-record-app\README.md" -Destination $localDir
+Copy-Item "C:\PROJECTS\HCL-Assignment\Assignment-03-Git-Fundamentals-and-Collaboration\student-record-app\.gitignore" -Destination $localDir
+Copy-Item "C:\PROJECTS\HCL-Assignment\Assignment-03-Git-Fundamentals-and-Collaboration\student-record-app\README.md" -Destination $localDir
 
 New-Item -ItemType Directory -Path "$localDir\src\main\java\com\hcl\training\day03" -Force | Out-Null
 @'
