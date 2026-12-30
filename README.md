@@ -17,7 +17,7 @@ This repository contains genuine, tested, and documented implementations for all
 | Assignment 06 | `Assignment-06-Spring-Core-Spring-Boot-and-REST/` | Assignment 6 — Spring Core, Spring Boot, and REST | Completed |
 | Assignment 07 | `Assignment-07-Spring-Security-and-JWT/` | Assignment 7 — Spring Security and JWT | Completed |
 | Assignment 08 | `Assignment-08-Backend-Testing-and-Code-Quality/` | Assignment 8 — Backend Testing and Code Quality | Completed |
-| Assignment 09 | `Assignment-09-Logging-and-Monitoring/` | Assignment 9 — Logging and Monitoring | Pending |
+| Assignment 09 | `Assignment-09-Logging-and-Monitoring/` | Assignment 9 — Logging and Monitoring | Completed |
 | Assignment 10 | `Assignment-10-SOLID-and-Design-Patterns/` | Assignment 10 — SOLID and Design Patterns | Pending |
 | Assignment 11 | `Assignment-11-HTML5-CSS3-and-Bootstrap-5/` | Assignment 11 — HTML5, CSS3, and Bootstrap 5 | Pending |
 | Assignment 12 | `Assignment-12-JavaScript-Fundamentals/` | Assignment 12 — JavaScript Fundamentals | Pending |

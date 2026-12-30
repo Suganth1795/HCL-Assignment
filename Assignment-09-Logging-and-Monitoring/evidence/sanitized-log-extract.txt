@@ -1,0 +1,4 @@
+2026-12-30 09:36:07.121 INFO  [corrId=SYSTEM] c.h.t.d.LoggingMonitoringApplication - Student Portal service started and ready to accept requests.
+2026-12-30 09:36:10.334 ERROR [corrId=corr-day09-err] c.h.t.d.e.GlobalExceptionHandler - Unhandled service failure occurred: Downstream grade database connection timed out
+2026-12-30 09:36:10.685 INFO  [corrId=corr-day09-101] c.h.t.d.controller.StudentController - Registering student: email=a***@hcl.edu, password=[REDACTED], authToken=[REDACTED], marks=88
+2026-12-30 09:36:10.727 WARN  [corrId=corr-day09-warn] c.h.t.d.e.GlobalExceptionHandler - Validation failure on request: name (Student name is required), marks (Marks must be <= 100), email (Email must be valid)
