@@ -1,0 +1,9 @@
+﻿=== Using StandardGradingStrategy ===
+[EMAIL] Welcome Aarav Sharma (aarav@hcl.edu)! Your assigned grade is B.
+Saved: Student[id=1, name=Aarav Sharma, email=aarav@hcl.edu, marks=55.0, grade=B]
+
+=== Using StrictHonorsGradingStrategy ===
+[EMAIL] Welcome Aarav Sharma (aarav@hcl.edu)! Your assigned grade is F.
+[EMAIL] Welcome Priya Nair (priya@hcl.edu)! Your assigned grade is A+.
+Saved: Student[id=1, name=Aarav Sharma, email=aarav@hcl.edu, marks=55.0, grade=F]
+Saved: Student[id=2, name=Priya Nair, email=priya@hcl.edu, marks=88.0, grade=A+]
