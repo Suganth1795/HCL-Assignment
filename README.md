@@ -19,7 +19,7 @@ This repository contains genuine, tested, and documented implementations for all
 | Assignment 08 | `Assignment-08-Backend-Testing-and-Code-Quality/` | Assignment 8 — Backend Testing and Code Quality | Completed |
 | Assignment 09 | `Assignment-09-Logging-and-Monitoring/` | Assignment 9 — Logging and Monitoring | Completed |
 | Assignment 10 | `Assignment-10-SOLID-and-Design-Patterns/` | Assignment 10 — SOLID and Design Patterns | Completed |
-| Assignment 11 | `Assignment-11-HTML5-CSS3-and-Bootstrap-5/` | Assignment 11 — HTML5, CSS3, and Bootstrap 5 | Pending |
+| Assignment 11 | `Assignment-11-HTML5-CSS3-and-Bootstrap-5/` | Assignment 11 — HTML5, CSS3, and Bootstrap 5 | Completed |
 | Assignment 12 | `Assignment-12-JavaScript-Fundamentals/` | Assignment 12 — JavaScript Fundamentals | Pending |
 | Assignment 13 | `Assignment-13-TypeScript/` | Assignment 13 — TypeScript | Pending |
 | Assignment 14 | `Assignment-14-React-js/` | Assignment 14 — React.js, React Testing Library & Playwright | Pending |
